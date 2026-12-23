@@ -2,3 +2,4 @@
 .panel h2 { margin: 0; font-size: 1.25rem; }
 .panel w-data-table { min-width: 0; }
 .panel .w-data-table-footer { flex-wrap: wrap; }
+.panel th:last-child .w-table-sort { justify-content: flex-end; }
