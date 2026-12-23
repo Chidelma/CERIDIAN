@@ -1,0 +1,2 @@
+class BreedSourceSlow(Exception):
+    pass

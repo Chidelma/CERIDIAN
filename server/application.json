@@ -1,0 +1,6 @@
+{
+  "server": { "host": "127.0.0.1", "port": 8080, "maxbody": 65536 },
+  "datasource": { "driver": "sqlite", "url": "${BREEDS_DATABASE}" },
+  "outgoing": { "hosts": ["dog.ceo"] },
+  "breeds": { "source": "https://dog.ceo/api/breeds/list/all", "seconds": 10 }
+}

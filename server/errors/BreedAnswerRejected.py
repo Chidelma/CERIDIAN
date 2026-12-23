@@ -1,0 +1,2 @@
+class BreedAnswerRejected(Exception):
+    pass

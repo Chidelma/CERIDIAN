@@ -1,0 +1,2 @@
+class BreedSourceFailed(Exception):
+    pass
