@@ -35,7 +35,7 @@ bun install
 bun run start
 ```
 
-Open <http://127.0.0.1:8080> and choose **Start the import**. The first start of the server makes the file `data/breeds.db`. The saved breeds stay there after a restart.
+Open <http://127.0.0.1:8080> and choose **Start the import**. The server does not watch the files. Start it again after you change the code. The first start of the server makes the file `data/breeds.db`. The saved breeds stay there after a restart.
 
 > **There is no sign-in.** Everyone who can reach the server can start an import. The server listens only on your own computer (`127.0.0.1`). Add a sign-in before you open it to a network.
 
@@ -93,10 +93,19 @@ bun run test:browser
 | `server/helpers/BreedDownload.py` | the program that reads the list, with a time limit and a size limit |
 | `client/` | the page, its components and its service |
 | `database/schema.sql` | the table for the breeds |
-| `tests/` | tests that use the running app or the download program |
+| `tests/` | tests of the running app, of the download program and of the project files |
 | `vendor/duvay/`, `ui/` | the DuVay source and the copied `w-alert` component |
 | `scripts/yckr.ts` | makes the SQLite file and calls `yckr` with your local builds |
 | `scripts/duvay.mjs` | builds the DuVay files in `client/shared/assets/duvay` (`bun run duvay`) |
+
+## State
+
+A finished example, not a product.
+
+- The app runs on your own computer. It has no sign-in and no deployment.
+- The tests ran on macOS. They did not run on Linux or Windows.
+- KYCKR and KWYCKR have no release with the features used here, so you build them yourself.
+- GitHub runs only the tests of the download program and of the project files. The other tests need those programs, so run them on your computer.
 
 ## Contribute
 

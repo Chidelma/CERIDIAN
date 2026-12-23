@@ -25,5 +25,5 @@ jobs:
       - run: bun install --frozen-lockfile
       - name: The DuVay files match their source
         run: bun run duvay && git diff --exit-code
-      - name: The download program keeps its time and size limits
-        run: bun test tests/program
+      - name: The download program keeps its limits, and the project files are complete
+        run: bun test tests/program tests/project

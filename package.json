@@ -7,7 +7,7 @@
   "scripts": {
     "duvay": "bun scripts/duvay.mjs",
     "start": "bun scripts/yckr.ts data/breeds.db --kw --k serve .",
-    "test": "bun scripts/yckr.ts dist/unit/breeds.db --kw test . && bun scripts/yckr.ts dist/unit/breeds.db --k test . --coverage && bun test tests/program tests/http",
+    "test": "bun scripts/yckr.ts dist/unit/breeds.db --kw test . && bun scripts/yckr.ts dist/unit/breeds.db --k test . --coverage && bun test tests/program tests/project tests/http",
     "test:browser": "playwright test"
   },
   "devDependencies": {
