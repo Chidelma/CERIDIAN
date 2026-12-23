@@ -1,0 +1,20 @@
+<section class="panel" aria-labelledby="import-title">
+  <h2 id="import-title">Import</h2>
+  <p class="hint">Reads the newest list from the public Dog API and saves it. A breed that is already saved gets its new count.</p>
+  <div class="actions">
+    <w-btn variant="filled" size="lg" text="Start the import" :disabled="breeds.busy" on:click="breeds.start()"></w-btn>
+  </div>
+  <div class="progress">
+    <logic :if="breeds.busy">
+      <w-progress-linear indeterminate rounded aria-label="Working"></w-progress-linear>
+    </logic>
+  </div>
+  <div aria-live="polite">
+    <logic :if="breeds.problem">
+      <w-alert type="error" variant="tonal" title="This did not work" :text="breeds.problem"></w-alert>
+    </logic>
+    <logic :else-if="breeds.notice">
+      <w-alert type="success" variant="tonal" live="polite" :text="breeds.notice"></w-alert>
+    </logic>
+  </div>
+</section>

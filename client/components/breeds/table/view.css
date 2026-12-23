@@ -1,0 +1,4 @@
+.panel { display: grid; gap: var(--w-space-4); min-width: 0; padding: var(--w-space-6); background: var(--w-surface); border: 1px solid #cfdcd8; border-radius: 1rem; box-shadow: 0 12px 32px -20px rgb(16 52 47 / 45%); }
+.panel h2 { margin: 0; font-size: 1.25rem; }
+.panel w-data-table { min-width: 0; }
+.panel .w-data-table-footer { flex-wrap: wrap; }

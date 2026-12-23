@@ -1,0 +1,7 @@
+<section class="panel" aria-labelledby="table-title">
+  <h2 id="table-title">Sub-breeds of each breed</h2>
+  <w-data-table aria-label="Sub-breeds of each breed" item-value="breed" hover mobile-breakpoint="0"
+    no-data-text="No breeds yet. Start the first import."
+    headers='[{"title":"Breed","key":"breed"},{"title":"Sub-breeds","key":"count","align":"end"}]'
+    :items="breeds.rows"></w-data-table>
+</section>
